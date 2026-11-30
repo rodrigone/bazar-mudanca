@@ -1,7 +1,7 @@
 # Anúncios Enjoei — itens de São Paulo (dez/2026)
 
 Rascunho pronto para subir. Falta aplicar as orientações do Rodrigo (categorias, frete/retirada, regras da Enjoei) antes de publicar.
-Retirada no Brooklin, São Paulo, até **15/12/2026**. Fotos em `img/` e no Drive (`bazar-mudanca/fotos/`), capa = `-1`.
+Retirada no Brooklin, São Paulo, até **15/12/2026**. Fotos em `img/` e no Drive (`cowork-rodrigo/moradia/bazar-mudanca/fotos/`, uma pasta por item), capa = `-1`.
 
 > Modelos, preços e datas de compra vêm do levantamento anterior (Notion "Bazar SP — itens à venda"). Medidas "a confirmar" são estimativas pelas fotos — medir com trena antes de publicar.
 > A Enjoei cobra comissão; a coluna "Enjoei" sobe ~20% para o líquido ficar perto do preço do site.
